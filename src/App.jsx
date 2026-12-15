@@ -1,10 +1,11 @@
-import Home from "./Home";
 
-const App = () => {
+import Home from "./pages/Home_page";
+
+function App() {
   return (
-    <div>
-      <Home/>
+    <div className="App">
+      <Home />
     </div>
-  )
+  );
 }
-export default App
+export default App;
